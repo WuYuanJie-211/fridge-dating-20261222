@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "I watch my owner bring home exciting new takeout every Friday, "
-    "swear it's the one, and ghost it on my middle shelf until it's fuzzy."
+    "My owner's love language is sharing, since the uncovered tuna "
+    "on my top shelf now flavors my ice cubes."
 )
 OUTPUT_PATH = "/output/entry.txt"
 
